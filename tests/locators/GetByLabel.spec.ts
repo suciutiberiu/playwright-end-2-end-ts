@@ -5,11 +5,10 @@ test('Get By Label practice - inside form', async ({ page }) => {
 
     const name = page.getByLabel('name');
 
+    await name.fill('Mary');
+    await name.clear();
     await name.fill('Tiberiu');
 
     const email = page.getByLabel('email');
-
     await email.fill('tiberiu@example.com');
-
-    await page.pause();
 })
